@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142b43">
+  <meta name="description" content="Kartu nama digital — informasi telepon, email, dan alamat.">
+  <title>Kartu Nama Digital</title>
+  <style>
+    :root { color-scheme: light; --navy:#142b43; --muted:#657386; --line:#e8edf2; }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; min-height:100vh; padding:28px 16px;
+      display:grid; place-items:center;
+      background:linear-gradient(145deg,#edf2f7,#f8fafc 55%,#e8eef4);
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+      color:#172536;
+    }
+    .card {
+      width:min(100%,430px); background:#fff; border:1px solid #e5eaf0;
+      border-radius:25px; overflow:hidden; box-shadow:0 22px 60px rgba(20,43,67,.13);
+    }
+    .hero {
+      background:linear-gradient(135deg,#142b43,#254966);
+      color:#fff; text-align:center; padding:36px 24px 32px;
+    }
+    .monogram {
+      width:76px;height:76px;margin:0 auto 17px;border-radius:50%;
+      display:grid;place-items:center;background:rgba(255,255,255,.13);
+      border:1px solid rgba(255,255,255,.32);font-size:27px;font-weight:700;
+      letter-spacing:2px;
+    }
+    h1 { margin:0;font-size:23px;letter-spacing:1.1px;font-weight:700; }
+    .subtitle { margin:9px 0 0;color:#d7e2ec;font-size:13px;letter-spacing:2px; }
+    .intro { margin:16px 0 0;color:#eef3f8;font-size:14px;line-height:1.6; }
+    .content { padding:24px; }
+    .item {
+      display:flex;align-items:center;gap:14px;padding:16px 14px;
+      border:1px solid var(--line);border-radius:15px;margin-bottom:12px;
+      text-decoration:none;color:inherit;transition:transform .15s,border-color .15s;
+    }
+    .item:hover { transform:translateY(-2px);border-color:#bdcad7; }
+    .icon {
+      flex:0 0 43px;width:43px;height:43px;border-radius:12px;
+      display:grid;place-items:center;background:#eef3f7;color:var(--navy);
+    }
+    .icon svg { width:21px;height:21px; }
+    .details { min-width:0;flex:1; }
+    .label { display:block;font-size:12px;color:var(--muted);margin-bottom:5px; }
+    .value { display:block;font-size:14px;font-weight:650;line-height:1.45;overflow-wrap:anywhere; }
+    .arrow { color:#8a98a8;font-size:20px; }
+    .save {
+      width:100%;border:0;border-radius:14px;padding:15px 18px;margin-top:5px;
+      background:var(--navy);color:#fff;font-size:14px;font-weight:700;
+      cursor:pointer;text-decoration:none;display:block;text-align:center;
+    }
+    .save:hover { background:#203f5d; }
+    footer { text-align:center;padding:0 24px 24px;color:#8995a3;font-size:11px; }
+    @media (max-width:360px) { .content{padding:18px}.hero{padding:30px 18px} }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <header class="hero">
+      <div class="monogram" aria-hidden="true">CC</div>
+      <h1>PERSONAL CONTACT</h1>
+      <p class="subtitle">DIGITAL BUSINESS CARD</p>
+      <p class="intro">Silakan pilih informasi di bawah untuk menghubungi atau menemukan alamat.</p>
+    </header>
+
+    <section class="content" aria-label="Informasi kontak">
+      <a class="item" href="tel:0817002899">
+        <span class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 2.8a2 2 0 0 1-.6 1.9L7.1 10.3a16 16 0 0 0 6 6l1.9-1.9a2 2 0 0 1 1.9-.6l2.8.5a2 2 0 0 1 1.7 2.6z"/></svg>
+        </span>
+        <span class="details"><span class="label">Nomor telepon</span><span class="value">0817002899</span></span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+
+      <a class="item" href="mailto:charlieleonarfey@gmail.com">
+        <span class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+        </span>
+        <span class="details"><span class="label">Email</span><span class="value">charlieleonarfey@gmail.com</span></span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+
+      <a class="item" href="https://www.google.com/maps/search/?api=1&query=Tierra%20SOHO%20D-19%20Jl.%20Darmo%20Harapan%20I%20Surabaya%2060187" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        </span>
+        <span class="details"><span class="label">Alamat</span><span class="value">Tierra SOHO D - 19, Jl. Darmo Harapan I, Surabaya 60187</span></span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+
+      <a class="save" href="contact.vcf" download>Simpan Kontak ke HP</a>
+    </section>
+    <footer>Kartu nama digital · Kontak pribadi</footer>
+  </main>
+</body>
+</html>
